@@ -22,7 +22,7 @@ const Footer = () => {
           <ul className="space-y-3">
             <li>
               <a
-                href="#features"
+               href="/contact"
                 className="hover:text-blue-500 dark:hover:text-blue-400 transition"
               >
                 Features
@@ -30,7 +30,7 @@ const Footer = () => {
             </li>
             <li>
               <a
-                href="#pricing"
+              href="/contact"
                 className="hover:text-blue-500 dark:hover:text-blue-400 transition"
               >
                 Pricing
@@ -38,7 +38,7 @@ const Footer = () => {
             </li>
             <li>
               <a
-                href="#about"
+              href="/contact"
                 className="hover:text-blue-500 dark:hover:text-blue-400 transition"
               >
                 About
@@ -46,7 +46,7 @@ const Footer = () => {
             </li>
             <li>
               <a
-                href="#contact"
+              href="/contact"
                 className="hover:text-blue-500 dark:hover:text-blue-400 transition"
               >
                 Contact
@@ -60,25 +60,25 @@ const Footer = () => {
           <h4 className="text-white font-semibold mb-4">Follow Us</h4>
           <div className="flex justify-center md:justify-start space-x-4">
             <a
-              href="#"
+             href="/contact"
               className="p-2 bg-gray-700 dark:bg-gray-700 rounded-full hover:bg-blue-500 dark:hover:bg-blue-400 transition text-white"
             >
               <FaTwitter />
             </a>
             <a
-             href="javascript:void(0)"
+            href="/contact"
               className="p-2 bg-gray-700 dark:bg-gray-700 rounded-full hover:bg-blue-600 dark:hover:bg-blue-500 transition text-white"
             >
               <FaFacebookF />
             </a>
             <a
-             href="javascript:void(0)"
+            href="/contact"
               className="p-2 bg-gray-700 dark:bg-gray-700 rounded-full hover:bg-blue-700 dark:hover:bg-blue-600 transition text-white"
             >
               <FaLinkedinIn />
             </a>
             <a
-             href="javascript:void(0)"
+             href="/contact"
               className="p-2 bg-gray-700 dark:bg-gray-700 rounded-full hover:bg-pink-500 dark:hover:bg-pink-400 transition text-white"
             >
               <FaInstagram />

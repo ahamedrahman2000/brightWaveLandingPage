@@ -18,10 +18,10 @@ const Navbar = () => {
           </div>
 
           <nav className="hidden md:flex space-x-8 text-gray-700 font-medium  ">
-            <a href="#features" className="hover:text-blue-600 dark:text-gray-300" >  Features </a>
-            <a href="#pricing"  className="hover:text-blue-600 dark:text-gray-300"  > Pricing </a>
-            <a href="#about" className="hover:text-blue-600 dark:text-gray-300">  About </a>
-            <a href="#contact" className="hover:text-blue-600 dark:text-gray-300"  >  Contact </a>
+            <a href="/contact" className="hover:text-blue-600 dark:text-gray-300" >  Features </a>
+            <a href="/contact"  className="hover:text-blue-600 dark:text-gray-300"  > Pricing </a>
+            <a href="/contact" className="hover:text-blue-600 dark:text-gray-300">  About </a>
+            <a href="/contact" className="hover:text-blue-600 dark:text-gray-300"  >  Contact </a>
           </nav>
 
           <div className="flex items-center space-x-4">
@@ -42,13 +42,13 @@ const Navbar = () => {
         {open && (
           <div className="bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-700 md:hidden">
             <nav className="flex flex-col items-center space-y-4 py-4">
-              <a  href="#features"  onClick={() => setOpen(false)} className="text-gray-700 dark:text-gray-300 hover:text-blue-600"  >
+              <a href="/contact"  onClick={() => setOpen(false)} className="text-gray-700 dark:text-gray-300 hover:text-blue-600"  >
                 Features  </a>
-              <a   href="#pricing"  onClick={() => setOpen(false)} className="text-gray-700 dark:text-gray-300 hover:text-blue-600"  >
+              <a   href="/contact"  onClick={() => setOpen(false)} className="text-gray-700 dark:text-gray-300 hover:text-blue-600"  >
                 Pricing </a>
-              <a href="#about" onClick={() => setOpen(false)} className="text-gray-700 dark:text-gray-300 hover:text-blue-600" >
+              <a href="/contact" onClick={() => setOpen(false)} className="text-gray-700 dark:text-gray-300 hover:text-blue-600" >
                 About </a>
-              <a href="#contact" onClick={() => setOpen(false)} className="text-gray-700 dark:text-gray-300 hover:text-blue-600" >
+              <a href="/contact" onClick={() => setOpen(false)} className="text-gray-700 dark:text-gray-300 hover:text-blue-600" >
                 Contact
               </a>
               <button onClick={() => setOpen(false)}  className="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition" >
